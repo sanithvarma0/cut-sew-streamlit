@@ -1,0 +1,320 @@
+{
+    "meta": {
+        "source_file": "300TC Solid BHG — Validated Fixture Reference (plan_300tc_solid.json)",
+        "sheet": "300TC SOLID",
+        "description": "300TC Solid BHG — Bag Part Pipeline Integration Test. Validates bag_part item_type computed correctly by the planning agent alongside full sheet sets. Note: in real Walmart cut plans bags are cut from D-grade fabric separately — this test exercises the bag_part pipeline capability."
+    },
+    "samples": [
+        {
+            "label": "TWIN — 300TC Solid (Full Set + Bag Front)",
+            "description": "flat + fitted + pillow (L_SHAPE, 1pc) + bag_part (front) | available=[106\",110\",118\"] | optimal=90–130\"",
+            "plan": {
+                "size": "TWIN",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [106.0, 110.0, 118.0],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 68.0,
+                        "ready_length": 96.0,
+                        "component_count": 1,
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.5
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 39.0,
+                        "ready_length": 75.0,
+                        "ready_drop": 14.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 32.0,
+                        "component_count": 1,
+                        "construction": "L_SHAPE",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 0.75
+                        }
+                    },
+                    "bag_part": {
+                        "ready_width": 8.5,
+                        "ready_length": 18.25,
+                        "component_count": 1,
+                        "margins_override": {
+                            "hem_all_around": 0.5
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 1.78,
+                "fitted_mtr": 1.78,
+                "pillow_mtr": 0.36,
+                "bag_mtr": 0.04,
+                "total_satin_mtr": 3.96
+            },
+            "excel_cuts": {
+                "flat": [70.0, 103.5],
+                "fitted": [70.0, 106.0, 15.0],
+                "pillowcase": [42.0, 38.75],
+                "bag_part": [9.5, 19.25]
+            },
+            "notes": [
+                "bag_part = bag FRONT (velcro panel): ready 8.5\"×18.25\", hem_all_around=0.5\"",
+                "cut_w = 8.5 + 2×0.5 = 9.5\"  |  cut_l = 18.25 + 2×0.5 = 19.25\"",
+                "Bag formula: simple rectangle — no drop, no construction variant",
+                "RULE-040: hem_all_around=0.5\" for all bag parts",
+                "TWIN set ships with 1 standard pillowcase (component_count=1)"
+            ]
+        },
+        {
+            "label": "QUEEN — 300TC Solid (Full Set + Bag Front)",
+            "description": "flat + fitted + pillow (L_SHAPE, 2pc) + bag_part (front) | available=[110\",118\"] | optimal=90–130\"",
+            "plan": {
+                "size": "QUEEN",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [110.0, 118.0],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 94.0,
+                        "ready_length": 102.0,
+                        "component_count": 1,
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.5
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 60.0,
+                        "ready_length": 80.0,
+                        "ready_drop": 16.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 32.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.0
+                        }
+                    },
+                    "bag_part": {
+                        "ready_width": 11.5,
+                        "ready_length": 19.75,
+                        "component_count": 1,
+                        "margins_override": {
+                            "hem_all_around": 0.5
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.44,
+                "fitted_mtr": 2.41,
+                "pillow_mtr": 0.71,
+                "bag_mtr": 0.06,
+                "total_satin_mtr": 5.62
+            },
+            "excel_cuts": {
+                "flat": [96.0, 109.5],
+                "fitted": [95.0, 115.0, 17.0],
+                "pillowcase": [42.0, 39.0],
+                "bag_part": [12.5, 20.75]
+            },
+            "notes": [
+                "bag_part = bag FRONT (velcro panel): ready 11.5\"×19.75\", hem_all_around=0.5\"",
+                "cut_w = 11.5 + 2×0.5 = 12.5\"  |  cut_l = 19.75 + 2×0.5 = 20.75\"",
+                "QUEEN bags per plant Excel: W/L pattern on 118\" width (5 repeats) — pipeline may pick L/L for higher efficiency; cut dimensions are orientation-independent",
+                "QUEEN set ships with 2 standard pillowcases (component_count=2)"
+            ]
+        },
+        {
+            "label": "QUEEN — 300TC Solid (Bag Back Standalone)",
+            "description": "bag_part (back) only | available=[118\"] | optimal=90–130\"",
+            "plan": {
+                "size": "QUEEN",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [118.0],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "bag_part": {
+                        "ready_width": 11.5,
+                        "ready_length": 12.75,
+                        "component_count": 1,
+                        "margins_override": {
+                            "hem_all_around": 0.5
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "bag_mtr": 0.04,
+                "total_satin_mtr": 0.04
+            },
+            "excel_cuts": {
+                "bag_part": [12.5, 13.75]
+            },
+            "notes": [
+                "bag_part = bag BACK (pocket panel): ready 11.5\"×12.75\", hem_all_around=0.5\"",
+                "cut_w = 11.5 + 2×0.5 = 12.5\"  |  cut_l = 12.75 + 2×0.5 = 13.75\"",
+                "Standalone run: demonstrates bag_part can be planned independently (e.g. when cut from D-grade on a separate roll)",
+                "bag_back is shorter than bag_front (12.75\" vs 19.75\") — only the flap/velcro length differs"
+            ]
+        }
+        ,
+        {
+            "label": "TWIN — 300TC Solid (Full Set + Bag Front + Bag Back)",
+            "description": "flat + fitted + pillow (L_SHAPE, 1pc) + bag_front + bag_back | both bag panels expected MTR=0 via corner recovery",
+            "plan": {
+                "size": "TWIN",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [106.0, 110.0, 118.0],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 68.0,
+                        "ready_length": 96.0,
+                        "component_count": 1,
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.5
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 39.0,
+                        "ready_length": 75.0,
+                        "ready_drop": 14.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 32.0,
+                        "component_count": 1,
+                        "construction": "L_SHAPE",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 0.75
+                        }
+                    },
+                    "bag_front": {
+                        "ready_width": 8.5,
+                        "ready_length": 18.25,
+                        "component_count": 1,
+                        "margins_override": {
+                            "hem_all_around": 0.5
+                        }
+                    },
+                    "bag_back": {
+                        "ready_width": 8.5,
+                        "ready_length": 11.25,
+                        "component_count": 1,
+                        "margins_override": {
+                            "hem_all_around": 0.5
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 1.78,
+                "fitted_mtr": 1.78,
+                "pillow_mtr": 0.36,
+                "total_satin_mtr": 3.92
+            },
+            "notes": [
+                "bag_front (velcro panel): ready 8.5\"×18.25\"  → cut 9.5\"×19.25\"",
+                "bag_back  (pocket panel): ready 8.5\"×11.25\"  → cut 9.5\"×12.25\"",
+                "fitted drop=14\" → corner=15×15. 2 paired corners (30×15) → bag_front ✓. Single corner (15×15) → bag_back ✓.",
+                "Corners used: 3/4. Both bag panel MTR = 0 (no fresh cloth needed)."
+            ]
+        }
+    ],
+    "global_notes": [
+        "Dimensions sourced from validated test fixture plan_300tc_solid.json (300TC BHG product)",
+        "In real Walmart cut plans all bag parts are excluded from main satin MTR (cut from D-grade or fitted corner waste)",
+        "This file exercises the bag_part / bag_front / bag_back item types through the full planning pipeline",
+        "Bag formula: cut_w = ready_w + 2×hem_all_around  |  cut_l = ready_l + 2×hem_all_around  (RULE-040/041/042)",
+        "bag_front and bag_back are first-class item types — both use the same rectangle formula as bag_part",
+        "No shrinkage applied — greige_factor=0.95 for greige_width calculation only (BW = ready size)"
+    ]
+}

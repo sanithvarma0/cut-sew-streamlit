@@ -1,0 +1,211 @@
+{
+    "meta": {
+        "source_file": "BULK 12162025 WALMART 200TC PERCALE SOLID & PRINT SHEET CUT PLAN REVISED BAG.xlsx",
+        "sheet": "LXLPRINT (opt 1) / WXL SOLID OPT 2",
+        "description": "Walmart 200TC Percale Washed — Mixed Cut Plans (Printed Opt 1 & Solid Opt 2). Primary sizes: QUEEN, KING. Bag parts excluded per D-grade/waste policy."
+    },
+    "samples": [
+        {
+            "label": "QUEEN — Walmart 200TC Percale Printed",
+            "description": "flat + fitted + pillow (L_SHAPE) | available=[101\",114\",120\"] | optimal=90–130\"",
+            "plan": {
+                "size": "QUEEN",
+                "fabric_type": "pattern",
+                "order_qty": 1000,
+                "greige_factor": 0.91,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    101.0,
+                    114.0,
+                    120.0
+                ],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 94.0,
+                        "ready_length": 102.0,
+                        "component_count": 1,
+                        "orientation": "L/L",
+                        "margins_override": {
+                            "widthwise_margin": 4.0,
+                            "lw_top": 8.0,
+                            "lw_bottom": 2.0
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 60.0,
+                        "ready_length": 80.0,
+                        "ready_drop": 16.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 2.0,
+                            "body_margin_w": 2.0,
+                            "body_margin_l": 4.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 32.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 4.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 2.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.85,
+                "fitted_mtr": 3.04,
+                "pillow_mtr": 0.74,
+                "total_satin_mtr": 6.63,
+                "marker_eff_avg": 94.87,
+                "excluded_items": [
+                    "self_bag_front",
+                    "self_bag_back",
+                    "self_bag_flap",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    98.0,
+                    112.0
+                ],
+                "fitted": [
+                    98.0,
+                    120.0,
+                    18.0
+                ],
+                "pillowcase": [
+                    44.0,
+                    39.0
+                ]
+            },
+            "notes": [
+                "Bag parts excluded — Excel remarks: 'CUT FIRST D GRADE FABRIC THEN CUT FRESH' & 'SELF BAG CUT FROM FITTED CORNER'",
+                "Greige factor ~0.91 (101/111 for flat, 120/132 for pillow)",
+                "Pilot run noted 0.5\" flat width plus & 1.5\" length minus for TWIN, but QUEEN cut plan remains baseline",
+                "Fitted uses 15mm all-around elastic with Welfit finish; tunnel_allowance=1.0\" per spec"
+            ]
+        },
+        {
+            "label": "KING — Walmart 200TC Percale Solid",
+            "description": "flat + fitted + pillow (U_SHAPE) | available=[114\",120\"] | optimal=100–130\"",
+            "plan": {
+                "size": "KING",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.912,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    114.0,
+                    120.0
+                ],
+                "optimal_widths": {
+                    "min": 100,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 115.0,
+                        "ready_length": 102.0,
+                        "component_count": 1,
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 7.0,
+                            "lw_bottom": 2.0
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 78.0,
+                        "ready_length": 80.0,
+                        "ready_drop": 16.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 2.0,
+                            "body_margin_w": 4.0,
+                            "body_margin_l": 3.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 40.0,
+                        "component_count": 2,
+                        "construction": "U_SHAPE",
+                        "margins_override": {
+                            "construction": "U_SHAPE",
+                            "widthwise_margin": 3.0,
+                            "lw_top": 7.0,
+                            "lw_bottom": 7.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.98,
+                "fitted_mtr": 3.01,
+                "pillow_mtr": 0.96,
+                "total_satin_mtr": 6.94,
+                "marker_eff_avg": 95.83,
+                "excluded_items": [
+                    "self_bag_front",
+                    "self_bag_back",
+                    "self_bag_flap",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    117.0,
+                    111.0
+                ],
+                "fitted": [
+                    118.0,
+                    119.0,
+                    18.0
+                ],
+                "pillowcase": [
+                    23.0,
+                    94.0
+                ]
+            },
+            "notes": [
+                "Bag parts excluded — Excel remarks: 'SELF BAG CUT FROM D GRADE FABRIC & CUT 2 FITTED TOGETHER'",
+                "Greige factor ~0.912 (114/125 for flat, 120/132 for fitted/pillow)",
+                "King pillow uses U_SHAPE construction (length doubled: front+back end-to-end) with 5.5\" top/bottom hems",
+                "Solid cut plan runs on wider 114\"/120\" rolls vs Printed's mixed 101\"/114\"/120\" strategy",
+                "Pilot run flagged king bag fitting appearance issues; cut dimensions unchanged pending buyer review"
+            ]
+        }
+    ],
+    "global_notes": [
+        "Washed program: Finished ready sizes used; greige factor accounts for pre-wash width reduction only",
+        "All SELF BAG components (front/back/flap/tie) excluded from main satin MTR — Excel mandates D-grade or fitted-corner waste recovery",
+        "Printed (Opt 1) uses mixed widths per item to maximize marker efficiency on patterned rolls",
+        "Solid (Opt 2) consolidates widths for streamlined inventory management",
+        "Pilot run report (Jan 2025) noted minor measurement deviations (+/- 0.5\" to 1.5\") but approved proceeding with current cut plan after 0.5\" flat width reduction was evaluated",
+        "To run other sizes (TWIN, FULL, SPC, KPC), map `ready_width`/`ready_length` from the respective Excel blocks and adjust `component_count` & `construction` as noted"
+    ]
+}

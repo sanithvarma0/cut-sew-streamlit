@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "version": "1.0",
+    "description": "Manufacturing rule book — single source of truth for all margins, allowances, and construction rules.",
+    "note": "All margin values are in inches. Rule book is read at runtime and never hardcoded in engine code."
+  },
+
+  "rules": [
+    {
+      "rule_id": "RULE-001",
+      "description": "Flat sheet — standard hem margins (all sizes except KING, CAL_KING)",
+      "applies_to": {"item": "flat", "size_exclude": ["KING", "CAL_KING"]},
+      "derives": {
+        "widthwise_margin": 2.0,
+        "lw_top": 6.0,
+        "lw_bottom": 1.5,
+        "note": "1\" seam + 1\" pleat fold + 4\" cuff on top; 0.5\" each side widthwise; 0.75\" bottom hem x2"
+      }
+    },
+    {
+      "rule_id": "RULE-002",
+      "description": "Flat sheet — KING / CAL_KING exception (wider side margin)",
+      "applies_to": {"item": "flat", "size": ["KING", "CAL_KING"]},
+      "derives": {
+        "widthwise_margin": 2.5,
+        "lw_top": 6.0,
+        "lw_bottom": 1.5,
+        "note": "Exception: wider sizes need extra 0.5\" side margin. Standard = 2.0\", KING/CK = 2.5\""
+      }
+    },
+    {
+      "rule_id": "RULE-003",
+      "description": "Flat sheet — 200TC simple hem margins (no pleat)",
+      "applies_to": {"item": "flat", "hem_type": "simple"},
+      "derives": {
+        "widthwise_margin": 1.5,
+        "lw_top": 5.0,
+        "lw_bottom": 1.0,
+        "note": "4\" cuff + 1\" fold on top (no pleat); 0.75\" each side widthwise; 0.5\" bottom hem x2"
+      }
+    },
+    {
+      "rule_id": "RULE-010",
+      "description": "Fitted sheet — all elastic types produce same tunnel and body margins",
+      "applies_to": {"item": "fitted", "elastic_type": ["simple", "welfit", "T-shape"]},
+      "derives": {
+        "tunnel_allowance": 1.0,
+        "body_margin_w": 1.0,
+        "body_margin_l": 1.0,
+        "note": "All elastic types confirmed = same 1\" allowance. Difference is construction technique, not margin."
+      }
+    },
+    {
+      "rule_id": "RULE-020",
+      "description": "Pillowcase — L-shape construction (300TC)",
+      "applies_to": {"item": "pillowcase", "construction": "L_SHAPE"},
+      "derives": {
+        "construction": "L_SHAPE",
+        "widthwise_margin": 2.0,
+        "lw_top": 6.0,
+        "lw_bottom": 0.75,
+        "note": "Opening end (cuff) = 6.0\"; closed end = 0.75\". Width is doubled (front+back side-by-side). Pattern = W/L."
+      }
+    },
+    {
+      "rule_id": "RULE-021",
+      "description": "Pillowcase — L-shape KPC (20x40) has slightly different bottom margin",
+      "applies_to": {"item": "pillowcase", "construction": "L_SHAPE", "size": ["KPC"]},
+      "derives": {
+        "construction": "L_SHAPE",
+        "widthwise_margin": 2.0,
+        "lw_top": 6.0,
+        "lw_bottom": 1.0,
+        "note": "KPC (20x40) L-shape has 1.0\" bottom margin instead of 0.75\""
+      }
+    },
+    {
+      "rule_id": "RULE-030",
+      "description": "Pillowcase — U-shape construction (200TC)",
+      "applies_to": {"item": "pillowcase", "construction": "U_SHAPE"},
+      "derives": {
+        "construction": "U_SHAPE",
+        "widthwise_margin": 1.0,
+        "lw_top": 3.5,
+        "lw_bottom": 3.5,
+        "note": "Both ends treated symmetrically in U-shape. Pattern = L/L."
+      }
+    },
+    {
+      "rule_id": "RULE-040",
+      "description": "Bag parts — simple rectangle with all-around hem",
+      "applies_to": {"item": "bag_part"},
+      "derives": {
+        "hem_all_around": 0.5,
+        "note": "All bag parts (front, back, flap, tie) treated as simple rectangles with 0.5\" hem all around."
+      }
+    },
+    {
+      "rule_id": "RULE-041",
+      "description": "Bag front panel — simple rectangle with all-around hem",
+      "applies_to": {"item": "bag_front"},
+      "derives": {
+        "hem_all_around": 0.5,
+        "note": "Bag front (velcro panel). Same formula as bag_part."
+      }
+    },
+    {
+      "rule_id": "RULE-042",
+      "description": "Bag back panel — simple rectangle with all-around hem",
+      "applies_to": {"item": "bag_back"},
+      "derives": {
+        "hem_all_around": 0.5,
+        "note": "Bag back (pocket panel). Same formula as bag_part."
+      }
+    }
+  ]
+}

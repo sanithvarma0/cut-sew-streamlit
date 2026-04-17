@@ -1,0 +1,204 @@
+{
+    "meta": {
+        "source_file": "BULK 05082025 Lysia Floral 001 WALMART 300 SOLID & PRINT  16thJuly2024 _ Twin xl and cal King JOBWORK.xlsx",
+        "sheet": "300TC SOLID",
+        "description": "Walmart 300TC Satin (Wrinkle Free) Solid — Jobwork Cut Plan. Primary sizes: TWIN_XL & CAL_KING. Bag parts excluded per D-grade/waste policy."
+    },
+    "samples": [
+        {
+            "label": "TWIN XL — Walmart 300TC Solid",
+            "description": "flat + fitted + pillow (L_SHAPE) | available=[110\",118\"] | optimal=90–130\"",
+            "plan": {
+                "size": "TWIN_XL",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.957,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    110.0,
+                    118.0
+                ],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 68.0,
+                        "ready_length": 96.0,
+                        "component_count": 1,
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.5
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 39.0,
+                        "ready_length": 80.0,
+                        "ready_drop": 14.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 0.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 32.0,
+                        "component_count": 1,
+                        "construction": "L_SHAPE",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 1.78,
+                "fitted_mtr": 1.78,
+                "pillow_mtr": 0.36,
+                "total_satin_mtr": 4.00,
+                "marker_eff_avg": 91.94,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    70.0,
+                    104.0
+                ],
+                "fitted": [
+                    70.0,
+                    110.0,
+                    15.0
+                ],
+                "pillowcase": [
+                    42.0,
+                    39.0
+                ]
+            },
+            "notes": [
+                "Bag parts excluded — Excel remarks: 'CUT FIRST D GRADE FABRIC THEN CUT FRESH'",
+                "Greige factor 0.957 derived from 110\"→115\" (0.9565) & 118\"→123\" (0.9593)",
+                "Fitted uses Welfit elastic with T-shape corners — tunnel_allowance=1.0\"",
+                "Twin XL typically ships with 1 pillowcase; component_count=1 matches sheet"
+            ]
+        },
+        {
+            "label": "CAL KING — Walmart 300TC Solid",
+            "description": "flat + fitted + pillow (L_SHAPE) | available=[110\",119\"] | optimal=100–130\"",
+            "plan": {
+                "size": "CAL_KING",
+                "fabric_type": "solid",
+                "order_qty": 1000,
+                "greige_factor": 0.962,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    110.0,
+                    119.0
+                ],
+                "optimal_widths": {
+                    "min": 100,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 110.0,
+                        "ready_length": 102.0,
+                        "component_count": 1,
+                        "margins_override": {
+                            "widthwise_margin": 2.5,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.5
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 72.0,
+                        "ready_length": 84.0,
+                        "ready_drop": 16.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 20.0,
+                        "ready_length": 40.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 6.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.86,
+                "fitted_mtr": 2.72,
+                "pillow_mtr": 1.07,
+                "total_satin_mtr": 6.74,
+                "marker_eff_avg": 96.99,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    112.5,
+                    109.5
+                ],
+                "fitted": [
+                    107.0,
+                    119.0,
+                    17.0
+                ],
+                "pillowcase": [
+                    42.0,
+                    47.0
+                ]
+            },
+            "notes": [
+                "Bag parts excluded — Excel remarks: 'CUT FIRST D GRADE FABRIC'",
+                "Greige factor 0.962 derived from 110\"→115\" (0.9565) & 119\"→123\" (0.9675)",
+                "Pillow L_SHAPE cut: 42\"×47\" fits 2 repeats across 119\" width (W/L pattern)",
+                "Fitted drop 16\" + 1\" tunnel = 17\" cut drop; cut_w=107\", cut_l=119\""
+            ]
+        }
+    ],
+    "global_notes": [
+        "Greige factors are size-specific due to supplier width variations (115\" vs 123\" greige)",
+        "All SELF BAG components excluded from main satin MTR — Excel mandates D-grade or fitted-corner waste recovery",
+        "Pillowcases use L_SHAPE construction for automatic cutting (width doubled, length single)",
+        "Fitted sheets use Welfit elastic finish with 1\" tunnel allowance and 0.5\" body margins",
+        "To run PRINTED variant: change fabric_type='pattern', add per-item 'orientation' keys matching the '300TC PRINTED' tab"
+    ]
+}

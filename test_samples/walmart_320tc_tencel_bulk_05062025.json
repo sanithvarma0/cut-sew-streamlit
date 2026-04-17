@@ -1,0 +1,423 @@
+{
+    "meta": {
+        "source_file": "BULK 05062025 WALMART 320TC TC 100% Tencel ( U shape bag ) Fresh.xlsx",
+        "sheet": "WEL FIT (OPTION 2)",
+        "description": "Walmart 320TC 100% Tencel Satin — Mixed Width Cut Plan (U-Shape Bag) — Sizes: FULL, QUEEN, KING, SPC, KPC"
+    },
+    "samples": [
+        {
+            "label": "FULL — Walmart 320TC Tencel",
+            "description": "flat + fitted + pillow (L_SHAPE) | available=[93\",115\"] | optimal=90–130\"",
+            "plan": {
+                "size": "FULL",
+                "fabric_type": "solid",
+                "order_qty": 32664,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    93.0,
+                    115.0
+                ],
+                "optimal_widths": {
+                    "min": 90,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 86.0,
+                        "ready_length": 96.0,
+                        "component_count": 1,
+                        "orientation": "L/L",
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 2.0
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 54.0,
+                        "ready_length": 75.0,
+                        "ready_drop": 18.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 21.0,
+                        "ready_length": 32.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.60,
+                "fitted_mtr": 2.90,
+                "pillow_mtr": 1.12,
+                "total_satin_mtr": 6.67,
+                "marker_eff_avg": 90.74,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    88.0,
+                    103.0
+                ],
+                "fitted": [
+                    93.0,
+                    114.0,
+                    19.0
+                ],
+                "pillowcase": [
+                    44.0,
+                    38.0
+                ]
+            },
+            "notes": [
+                "Self-bag parts excluded — cut from D-grade fabric per remark",
+                "Greige factor 0.95 used (93\" finished / 98\" greige ≈ 0.949, rounded)",
+                "Fitted uses Welfit elastic finish — tunnel_allowance=1\" per stitching spec",
+                "Pillow uses L_SHAPE construction (width doubled for front+back side-by-side)"
+            ]
+        },
+        {
+            "label": "QUEEN — Walmart 320TC Tencel",
+            "description": "flat + fitted + pillow (L_SHAPE) | available=[115\",119\"] | optimal=100–130\"",
+            "plan": {
+                "size": "QUEEN",
+                "fabric_type": "solid",
+                "order_qty": 50085,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    115.0,
+                    119.0
+                ],
+                "optimal_widths": {
+                    "min": 100,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 94.0,
+                        "ready_length": 104.0,
+                        "component_count": 1,
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 2.0
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 60.0,
+                        "ready_length": 80.0,
+                        "ready_drop": 18.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 21.0,
+                        "ready_length": 32.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.44,
+                "fitted_mtr": 2.51,
+                "pillow_mtr": 0.75,
+                "total_satin_mtr": 5.71,
+                "marker_eff_avg": 94.54,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    96.0,
+                    111.0
+                ],
+                "fitted": [
+                    99.0,
+                    119.0,
+                    19.0
+                ],
+                "pillowcase": [
+                    44.0,
+                    38.0
+                ]
+            },
+            "notes": [
+                "Self-bag parts excluded — cut from D-grade or flat-sheet side waste",
+                "Greige factor 0.95 (115\"/121\" ≈ 0.950)",
+                "Pillow cut at 119\" width with W/L pattern → 3 repeats across width"
+            ]
+        },
+        {
+            "label": "KING — Walmart 320TC Tencel",
+            "description": "flat + fitted + pillow (U_SHAPE manual / L_SHAPE auto) | available=[115\",119\"] | optimal=100–130\"",
+            "plan": {
+                "size": "KING",
+                "fabric_type": "solid",
+                "order_qty": 45730,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    115.0,
+                    119.0
+                ],
+                "optimal_widths": {
+                    "min": 100,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "flat": {
+                        "ready_width": 110.0,
+                        "ready_length": 104.0,
+                        "component_count": 1,
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 2.0
+                        }
+                    },
+                    "fitted": {
+                        "ready_width": 78.0,
+                        "ready_length": 80.0,
+                        "ready_drop": 18.0,
+                        "component_count": 1,
+                        "elastic_type": "welfit",
+                        "margins_override": {
+                            "tunnel_allowance": 1.0,
+                            "body_margin_w": 1.0,
+                            "body_margin_l": 1.0
+                        }
+                    },
+                    "pillowcase": {
+                        "ready_width": 21.0,
+                        "ready_length": 40.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "flat_mtr": 2.84,
+                "fitted_mtr": 3.02,
+                "pillow_mtr": 1.12,
+                "total_satin_mtr": 6.99,
+                "marker_eff_avg": 95.58,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "flat": [
+                    112.0,
+                    111.0
+                ],
+                "fitted": [
+                    117.0,
+                    119.0,
+                    19.0
+                ],
+                "pillowcase": [
+                    44.0,
+                    46.0
+                ]
+            },
+            "notes": [
+                "Pillow has two variants: U_SHAPE (manual, 23\"×90\" cut) and L_SHAPE (auto, 44\"×46\" cut) — L_SHAPE selected for pipeline compatibility",
+                "Fitted cut at 115\" width with L/L pattern (Excel remark: 'Assuming 117 fabric width received')",
+                "Self-bag parts excluded — cut from fitted corner waste or D-grade fabric"
+            ]
+        },
+        {
+            "label": "SPC — Walmart 320TC Tencel (Standard Pillow Case)",
+            "description": "pillow (L_SHAPE) only | available=[115\"] | optimal=100–130\"",
+            "plan": {
+                "size": "SPC",
+                "fabric_type": "solid",
+                "order_qty": 53351,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    115.0
+                ],
+                "optimal_widths": {
+                    "min": 100,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "pillowcase": {
+                        "ready_width": 21.0,
+                        "ready_length": 32.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "pillow_mtr": 0.75,
+                "total_satin_mtr": 0.77,
+                "marker_eff_avg": 98.52,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "pillowcase": [
+                    44.0,
+                    38.0
+                ]
+            },
+            "notes": [
+                "SPC = Standard Pillow Case only (no flat/fitted)",
+                "Bag parts excluded — cut from D-grade fabric",
+                "High marker efficiency (98.52%) due to L_SHAPE + W/L on 115\" width"
+            ]
+        },
+        {
+            "label": "KPC — Walmart 320TC Tencel (King Pillow Case)",
+            "description": "pillow (L_SHAPE) only | available=[115\"] | optimal=100–130\"",
+            "plan": {
+                "size": "KPC",
+                "fabric_type": "solid",
+                "order_qty": 58795,
+                "greige_factor": 0.95,
+                "greige_shrinkage": {
+                    "width": 1.0,
+                    "length": 1.0
+                },
+                "ready_shrinkage": null,
+                "available_widths": [
+                    115.0
+                ],
+                "optimal_widths": {
+                    "min": 100,
+                    "max": 130
+                },
+                "scenario_override": null,
+                "units": "inches",
+                "items": {
+                    "pillowcase": {
+                        "ready_width": 21.0,
+                        "ready_length": 40.0,
+                        "component_count": 2,
+                        "construction": "L_SHAPE",
+                        "orientation": "W/L",
+                        "margins_override": {
+                            "construction": "L_SHAPE",
+                            "widthwise_margin": 2.0,
+                            "lw_top": 5.0,
+                            "lw_bottom": 1.0
+                        }
+                    }
+                }
+            },
+            "excel_reference": {
+                "pillow_mtr": 1.12,
+                "total_satin_mtr": 1.14,
+                "marker_eff_avg": 98.64,
+                "excluded_items": [
+                    "self_bag_front_back",
+                    "self_bag_gusset",
+                    "self_bag_tie"
+                ]
+            },
+            "excel_cuts": {
+                "pillowcase": [
+                    44.0,
+                    46.0
+                ]
+            },
+            "notes": [
+                "KPC = King Pillow Case only (no flat/fitted)",
+                "Longer pillow length (40\" vs 32\") requires L_SHAPE + W/L on 115\" for 2 repeats",
+                "Bag parts excluded — cut from D-grade fabric"
+            ]
+        }
+    ],
+    "global_notes": [
+        "Greige factor averaged to 0.95 across all widths (93/98≈0.949, 115/121≈0.950, 119/125=0.952)",
+        "All self-bag components excluded from pipeline — Excel remarks specify D-grade fabric or waste recovery",
+        "Fitted sheets use 'welfit' elastic_type with T-shape corner elastic — tunnel_allowance=1\" per spec",
+        "Pillowcases default to L_SHAPE construction for automatic cutting; U_SHAPE variant exists for manual KING but not modeled here",
+        "Mixed-width strategy enabled: flat/fitted/pillow may use different optimal widths (93\", 115\", 119\")",
+        "Order quantities sourced from Excel 'TOTAL' row per size (e.g., FULL=32,664 sets)"
+    ]
+}

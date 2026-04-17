@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "source_file": "BULK 02192026 WALMART 400TC_ Bag From D grade_twin Xl and Cal King.xlsx",
+    "sheet": "Proposal WM 400TC",
+    "description": "Walmart 400TC Bulk 02192026 — TWIN XL and CAL KING"
+  },
+  "samples": [
+
+    {
+      "label": "TWIN XL — Walmart 400TC",
+      "description": "flat + pillow only  |  available=[71\",114\"]  |  optimal=60–150\"",
+      "plan": {
+        "size": "TWIN_XL",
+        "fabric_type": "pattern",
+        "order_qty": 500,
+        "greige_factor": 0.9421,
+        "greige_shrinkage": { "width": 1.0, "length": 1.0 },
+        "ready_shrinkage": null,
+        "available_widths": [71.0, 114.0],
+        "optimal_widths": { "min": 60, "max": 150 },
+        "scenario_override": null,
+        "units": "inches",
+        "items": {
+          "flat": {
+            "ready_width": 68.0,
+            "ready_length": 96.0,
+            "component_count": 1,
+            "orientation": "L/L",
+            "margins_override": { "widthwise_margin": 2.0, "lw_top": 5.0, "lw_bottom": 1.5 }
+          },
+          "pillowcase": {
+            "ready_width": 20.0,
+            "ready_length": 32.0,
+            "component_count": 1,
+            "construction": "U_SHAPE",
+            "orientation": "L/L",
+            "margins_override": { "construction": "U_SHAPE", "widthwise_margin": 2.0, "lw_top": 5.5, "lw_bottom": 5.5 }
+          }
+        }
+      },
+      "excel_reference": {
+        "flat_mtr": 2.60,
+        "fitted_mtr": 2.32,
+        "pillow_mtr": 0.38,
+        "lycra_mtr": 0.29,
+        "bag_mtr": 0.12,
+        "total_satin_mtr": 5.309,
+        "pipeline_items_mtr": 2.98,
+        "excluded_items": ["fitted (flexifit)", "lycra strip (separate fabric)", "bag (D-grade)"]
+      },
+      "excel_cuts": {
+        "flat":       [70.0, 102.5],
+        "pillowcase": [22.0, 75.0]
+      },
+      "notes": [
+        "FLEXIFITTED excluded — lycra attachment; cut_l asymmetry (91.5\") can't be modelled with symmetric drop formula",
+        "Bag excluded — D-grade fabric, not main satin roll",
+        "Lycra strip excluded — separate 63\" fabric roll",
+        "Greige factor 0.9421 used for all items (114\"/121\"); flat in Excel uses 71\"/77\" (gf=0.9221) for width display only"
+      ]
+    },
+
+    {
+      "label": "CAL KING — Walmart 400TC",
+      "description": "flat + pillow only  |  available=[114\"]  |  optimal=100–150\"",
+      "plan": {
+        "size": "CAL_KING",
+        "fabric_type": "pattern",
+        "order_qty": 500,
+        "greige_factor": 0.9421,
+        "greige_shrinkage": { "width": 1.0, "length": 1.0 },
+        "ready_shrinkage": null,
+        "available_widths": [114.0],
+        "optimal_widths": { "min": 100, "max": 150 },
+        "scenario_override": null,
+        "units": "inches",
+        "items": {
+          "flat": {
+            "ready_width": 110.0,
+            "ready_length": 102.0,
+            "component_count": 1,
+            "orientation": "L/L",
+            "margins_override": { "widthwise_margin": 2.0, "lw_top": 5.0, "lw_bottom": 1.5 }
+          },
+          "pillowcase": {
+            "ready_width": 20.0,
+            "ready_length": 40.0,
+            "component_count": 2,
+            "construction": "U_SHAPE",
+            "orientation": "L/L",
+            "margins_override": { "construction": "U_SHAPE", "widthwise_margin": 2.0, "lw_top": 5.5, "lw_bottom": 5.5 }
+          }
+        }
+      },
+      "excel_reference": {
+        "flat_mtr": 2.76,
+        "fitted_mtr": 2.43,
+        "pillow_mtr": 0.92,
+        "lycra_mtr": 0.66,
+        "bag_mtr": 0.12,
+        "total_satin_mtr": 6.106,
+        "pipeline_items_mtr": 3.68,
+        "excluded_items": ["fitted (flexifit)", "lycra strip (separate fabric)", "bag (D-grade)"]
+      },
+      "excel_cuts": {
+        "flat":       [112.0, 108.5],
+        "pillowcase": [22.0, 91.0]
+      },
+      "notes": [
+        "FLEXIFITTED excluded — same reason as TWIN XL",
+        "CAL KING pillow length is 40\" (not 32\" like TWIN) — verified in Excel",
+        "All items on 114\" width in Excel — user_requested path should show grouped (1 SKU)"
+      ]
+    }
+
+  ]
+}
